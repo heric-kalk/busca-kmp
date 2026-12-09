@@ -1,0 +1,7 @@
+java=21.0.13.1
+os=Linux amd64
+seed=42
+configuracoes=72
+linha_frequente(64)= * Licensed under the Apache License, Version 2.0 (the "License"  [ocorrências da linha inteira: 246]
+linha_rara(64)=- run: uv run --locked --no-default-groups --group pre-commit pr
+caractere_ausente=U+E000

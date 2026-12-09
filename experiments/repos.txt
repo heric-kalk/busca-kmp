@@ -1,0 +1,5 @@
+# URL e commit (40 hex) de cada repositório público usado no corpus experimental
+https://github.com/pallets/flask 49943b5a94413a530761350f04e896f76e8d620e
+https://github.com/psf/requests 3c7baaa05ab4aa49cc819ce3a819d260de19c157
+https://github.com/expressjs/express 43fca52d28a422c8be48fd489cbd4f2d6152bab6
+https://github.com/google/gson ed271aa1fd9948f24e0b68f0db2cf9ed7fa52400

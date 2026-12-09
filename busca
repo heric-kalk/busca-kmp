@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Atalho: ./busca add URL | list | search PADRÃO [--algorithm kmp|naive]
+DIR="$(cd "$(dirname "$0")" && pwd)"
+[ -f "$DIR/out/busca.jar" ] || "$DIR/build.sh" >&2
+# argumentos com acentos exigem um locale UTF-8
+case "${LC_ALL:-${LANG:-}}" in
+  *UTF-8*|*utf8*|*UTF8*) ;;
+  *) export LC_ALL=C.UTF-8 ;;
+esac
+exec java -Dfile.encoding=UTF-8 -jar "$DIR/out/busca.jar" "$@"

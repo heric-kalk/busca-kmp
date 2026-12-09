@@ -1,0 +1,145 @@
+series,label,corpus_files,corpus_chars,family,m,pattern,occurrences,algorithm,preprocessing_comparisons,search_comparisons,total_comparisons,same_occurrence_set
+m,full,888,6129493,freq,2, *,13677,naive,0,7114464,7114464,true
+m,full,888,6129493,freq,2, *,13677,kmp,1,7101666,7101667,true
+m,full,888,6129493,absent,2, \u{e000},0,naive,0,7114464,7114464,true
+m,full,888,6129493,absent,2, \u{e000},0,kmp,1,7115343,7115344,true
+m,full,888,6129493,spaces,2,  ,472197,naive,0,7114464,7114464,true
+m,full,888,6129493,spaces,2,  ,472197,kmp,1,6643146,6643147,true
+m,full,888,6129493,spaces_absent,2, \u{e000},0,naive,0,7114464,7114464,true
+m,full,888,6129493,spaces_absent,2, \u{e000},0,kmp,1,7115343,7115344,true
+m,full,888,6129493,freq,4, * L,265,naive,0,7136173,7136173,true
+m,full,888,6129493,freq,4, * L,265,kmp,4,7114813,7114817,true
+m,full,888,6129493,absent,4, * \u{e000},0,naive,0,7136173,7136173,true
+m,full,888,6129493,absent,4, * \u{e000},0,kmp,4,7115343,7115347,true
+m,full,888,6129493,spaces,4,    ,291350,naive,0,7958912,7958912,true
+m,full,888,6129493,spaces,4,    ,291350,kmp,3,6823993,6823996,true
+m,full,888,6129493,spaces_absent,4,   \u{e000},0,naive,0,7958912,7958912,true
+m,full,888,6129493,spaces_absent,4,   \u{e000},0,kmp,5,7115343,7115348,true
+m,full,888,6129493,freq,8, * Licen,246,naive,0,7132998,7132998,true
+m,full,888,6129493,freq,8, * Licen,246,kmp,8,7114832,7114840,true
+m,full,888,6129493,rare,8,- run: u,4,naive,0,6215631,6215631,true
+m,full,888,6129493,rare,8,- run: u,4,kmp,7,6218107,6218114,true
+m,full,888,6129493,absent,8, * Lice\u{e000},0,naive,0,7132998,7132998,true
+m,full,888,6129493,absent,8, * Lice\u{e000},0,kmp,8,7115078,7115086,true
+m,full,888,6129493,spaces,8,        ,98203,naive,0,8762478,8762478,true
+m,full,888,6129493,spaces,8,        ,98203,kmp,7,7017140,7017147,true
+m,full,888,6129493,spaces_absent,8,       \u{e000},0,naive,0,8762478,8762478,true
+m,full,888,6129493,spaces_absent,8,       \u{e000},0,kmp,13,7115343,7115356,true
+m,full,888,6129493,freq,16, * Licensed unde,246,naive,0,7126825,7126825,true
+m,full,888,6129493,freq,16, * Licensed unde,246,kmp,17,7114586,7114603,true
+m,full,888,6129493,rare,16,- run: uv run --,3,naive,0,6208676,6208676,true
+m,full,888,6129493,rare,16,- run: uv run --,3,kmp,16,6218105,6218121,true
+m,full,888,6129493,absent,16, * Licensed und\u{e000},0,naive,0,7126825,7126825,true
+m,full,888,6129493,absent,16, * Licensed und\u{e000},0,kmp,17,7114832,7114849,true
+m,full,888,6129493,spaces,16,                ,8796,naive,0,9090620,9090620,true
+m,full,888,6129493,spaces,16,                ,8796,kmp,15,7106547,7106562,true
+m,full,888,6129493,spaces_absent,16,               \u{e000},0,naive,0,9090620,9090620,true
+m,full,888,6129493,spaces_absent,16,               \u{e000},0,kmp,29,7115343,7115372,true
+m,full,888,6129493,freq,32, * Licensed under the Apache Lic,246,naive,0,7115139,7115139,true
+m,full,888,6129493,freq,32, * Licensed under the Apache Lic,246,kmp,36,7113848,7113884,true
+m,full,888,6129493,rare,32,- run: uv run --locked --no-defa,3,naive,0,6195051,6195051,true
+m,full,888,6129493,rare,32,- run: uv run --locked --no-defa,3,kmp,36,6218093,6218129,true
+m,full,888,6129493,absent,32, * Licensed under the Apache Li\u{e000},0,naive,0,7115139,7115139,true
+m,full,888,6129493,absent,32, * Licensed under the Apache Li\u{e000},0,kmp,36,7114094,7114130,true
+m,full,888,6129493,spaces,32,                                ,151,naive,0,9102968,9102968,true
+m,full,888,6129493,spaces,32,                                ,151,kmp,31,7115192,7115223,true
+m,full,888,6129493,spaces_absent,32,                               \u{e000},0,naive,0,9102968,9102968,true
+m,full,888,6129493,spaces_absent,32,                               \u{e000},0,kmp,61,7115343,7115404,true
+m,full,888,6129493,freq,64," * Licensed under the Apache License, Version 2.0 (the ""License""",246,naive,0,7092443,7092443,true
+m,full,888,6129493,freq,64," * Licensed under the Apache License, Version 2.0 (the ""License""",246,kmp,72,7112864,7112936,true
+m,full,888,6129493,rare,64,- run: uv run --locked --no-default-groups --group pre-commit pr,1,naive,0,6168555,6168555,true
+m,full,888,6129493,rare,64,- run: uv run --locked --no-default-groups --group pre-commit pr,1,kmp,72,6218085,6218157,true
+m,full,888,6129493,absent,64," * Licensed under the Apache License, Version 2.0 (the ""License\u{e000}",0,naive,0,7092443,7092443,true
+m,full,888,6129493,absent,64," * Licensed under the Apache License, Version 2.0 (the ""License\u{e000}",0,kmp,72,7113110,7113182,true
+m,full,888,6129493,spaces,64,                                                                ,0,naive,0,9066589,9066589,true
+m,full,888,6129493,spaces,64,                                                                ,0,kmp,63,7115343,7115406,true
+m,full,888,6129493,spaces_absent,64,                                                               \u{e000},0,naive,0,9066589,9066589,true
+m,full,888,6129493,spaces_absent,64,                                                               \u{e000},0,kmp,125,7115343,7115468,true
+N,frac=0.0625,56,362611,freq,16, * Licensed unde,16,naive,0,431367,431367,true
+N,frac=0.0625,56,362611,freq,16, * Licensed unde,16,kmp,17,430168,430185,true
+N,frac=0.0625,56,362611,rare,16,- run: uv run --,0,naive,0,363823,363823,true
+N,frac=0.0625,56,362611,rare,16,- run: uv run --,0,kmp,16,364560,364576,true
+N,frac=0.0625,56,362611,absent,16, * Licensed und\u{e000},0,naive,0,431367,431367,true
+N,frac=0.0625,56,362611,absent,16, * Licensed und\u{e000},0,kmp,17,430184,430201,true
+N,frac=0.0625,56,362611,spaces_absent,16,               \u{e000},0,naive,0,557035,557035,true
+N,frac=0.0625,56,362611,spaces_absent,16,               \u{e000},0,kmp,29,430219,430248,true
+N,frac=0.125,111,587808,freq,16, * Licensed unde,32,naive,0,698030,698030,true
+N,frac=0.125,111,587808,freq,16, * Licensed unde,32,kmp,17,696199,696216,true
+N,frac=0.125,111,587808,rare,16,- run: uv run --,0,naive,0,589112,589112,true
+N,frac=0.125,111,587808,rare,16,- run: uv run --,0,kmp,16,590634,590650,true
+N,frac=0.125,111,587808,absent,16, * Licensed und\u{e000},0,naive,0,698030,698030,true
+N,frac=0.125,111,587808,absent,16, * Licensed und\u{e000},0,kmp,17,696231,696248,true
+N,frac=0.125,111,587808,spaces_absent,16,               \u{e000},0,naive,0,895040,895040,true
+N,frac=0.125,111,587808,spaces_absent,16,               \u{e000},0,kmp,29,696300,696329,true
+N,frac=0.25,222,1450124,freq,16, * Licensed unde,71,naive,0,1735522,1735522,true
+N,frac=0.25,222,1450124,freq,16, * Licensed unde,71,kmp,17,1733140,1733157,true
+N,frac=0.25,222,1450124,rare,16,- run: uv run --,0,naive,0,1452947,1452947,true
+N,frac=0.25,222,1450124,rare,16,- run: uv run --,0,kmp,16,1456059,1456075,true
+N,frac=0.25,222,1450124,absent,16, * Licensed und\u{e000},0,naive,0,1735522,1735522,true
+N,frac=0.25,222,1450124,absent,16, * Licensed und\u{e000},0,kmp,17,1733211,1733228,true
+N,frac=0.25,222,1450124,spaces_absent,16,               \u{e000},0,naive,0,2381047,2381047,true
+N,frac=0.25,222,1450124,spaces_absent,16,               \u{e000},0,kmp,29,1733359,1733388,true
+N,frac=0.5,444,2823428,freq,16, * Licensed unde,127,naive,0,3387100,3387100,true
+N,frac=0.5,444,2823428,freq,16, * Licensed unde,127,kmp,17,3379501,3379518,true
+N,frac=0.5,444,2823428,rare,16,- run: uv run --,0,naive,0,2832285,2832285,true
+N,frac=0.5,444,2823428,rare,16,- run: uv run --,0,kmp,16,2837159,2837175,true
+N,frac=0.5,444,2823428,absent,16, * Licensed und\u{e000},0,naive,0,3387100,3387100,true
+N,frac=0.5,444,2823428,absent,16, * Licensed und\u{e000},0,kmp,17,3379628,3379645,true
+N,frac=0.5,444,2823428,spaces_absent,16,               \u{e000},0,naive,0,4608551,4608551,true
+N,frac=0.5,444,2823428,spaces_absent,16,               \u{e000},0,kmp,29,3379895,3379924,true
+N,frac=1.0,888,6129493,freq,16, * Licensed unde,246,naive,0,7126825,7126825,true
+N,frac=1.0,888,6129493,freq,16, * Licensed unde,246,kmp,17,7114586,7114603,true
+N,frac=1.0,888,6129493,rare,16,- run: uv run --,3,naive,0,6208676,6208676,true
+N,frac=1.0,888,6129493,rare,16,- run: uv run --,3,kmp,16,6218105,6218121,true
+N,frac=1.0,888,6129493,absent,16, * Licensed und\u{e000},0,naive,0,7126825,7126825,true
+N,frac=1.0,888,6129493,absent,16, * Licensed und\u{e000},0,kmp,17,7114832,7114849,true
+N,frac=1.0,888,6129493,spaces_absent,16,               \u{e000},0,naive,0,9090620,9090620,true
+N,frac=1.0,888,6129493,spaces_absent,16,               \u{e000},0,kmp,29,7115343,7115372,true
+repo,pallets/flask,231,1447282,freq,16, * Licensed unde,0,naive,0,1689726,1689726,true
+repo,pallets/flask,231,1447282,freq,16, * Licensed unde,0,kmp,17,1692975,1692992,true
+repo,pallets/flask,231,1447282,rare,16,- run: uv run --,3,naive,0,1460782,1460782,true
+repo,pallets/flask,231,1447282,rare,16,- run: uv run --,3,kmp,16,1463412,1463428,true
+repo,pallets/flask,231,1447282,absent,16, * Licensed und\u{e000},0,naive,0,1689726,1689726,true
+repo,pallets/flask,231,1447282,absent,16, * Licensed und\u{e000},0,kmp,17,1692975,1692992,true
+repo,pallets/flask,231,1447282,spaces_absent,16,               \u{e000},0,naive,0,2162593,2162593,true
+repo,pallets/flask,231,1447282,spaces_absent,16,               \u{e000},0,kmp,29,1692975,1693004,true
+repo,psf/requests,122,1547565,freq,16, * Licensed unde,0,naive,0,1695933,1695933,true
+repo,psf/requests,122,1547565,freq,16, * Licensed unde,0,kmp,17,1697665,1697682,true
+repo,psf/requests,122,1547565,rare,16,- run: uv run --,0,naive,0,1609562,1609562,true
+repo,psf/requests,122,1547565,rare,16,- run: uv run --,0,kmp,16,1610379,1610395,true
+repo,psf/requests,122,1547565,absent,16, * Licensed und\u{e000},0,naive,0,1695933,1695933,true
+repo,psf/requests,122,1547565,absent,16, * Licensed und\u{e000},0,kmp,17,1697665,1697682,true
+repo,psf/requests,122,1547565,spaces_absent,16,               \u{e000},0,naive,0,2038216,2038216,true
+repo,psf/requests,122,1547565,spaces_absent,16,               \u{e000},0,kmp,29,1697665,1697694,true
+repo,expressjs/express,216,726639,freq,16, * Licensed unde,0,naive,0,884615,884615,true
+repo,expressjs/express,216,726639,freq,16, * Licensed unde,0,kmp,17,883403,883420,true
+repo,expressjs/express,216,726639,rare,16,- run: uv run --,0,naive,0,729782,729782,true
+repo,expressjs/express,216,726639,rare,16,- run: uv run --,0,kmp,16,731386,731402,true
+repo,expressjs/express,216,726639,absent,16, * Licensed und\u{e000},0,naive,0,884615,884615,true
+repo,expressjs/express,216,726639,absent,16, * Licensed und\u{e000},0,kmp,17,883403,883420,true
+repo,expressjs/express,216,726639,spaces_absent,16,               \u{e000},0,naive,0,1179778,1179778,true
+repo,expressjs/express,216,726639,spaces_absent,16,               \u{e000},0,kmp,29,883408,883437,true
+repo,google/gson,319,2408007,freq,16, * Licensed unde,246,naive,0,2856551,2856551,true
+repo,google/gson,319,2408007,freq,16, * Licensed unde,246,kmp,17,2840543,2840560,true
+repo,google/gson,319,2408007,rare,16,- run: uv run --,0,naive,0,2408550,2408550,true
+repo,google/gson,319,2408007,rare,16,- run: uv run --,0,kmp,16,2412928,2412944,true
+repo,google/gson,319,2408007,absent,16, * Licensed und\u{e000},0,naive,0,2856551,2856551,true
+repo,google/gson,319,2408007,absent,16, * Licensed und\u{e000},0,kmp,17,2840789,2840806,true
+repo,google/gson,319,2408007,spaces_absent,16,               \u{e000},0,naive,0,3710033,3710033,true
+repo,google/gson,319,2408007,spaces_absent,16,               \u{e000},0,kmp,29,2841295,2841324,true
+handpicked,full,888,6129493,handpicked,9,import os,30,naive,0,6357492,6357492,true
+handpicked,full,888,6129493,handpicked,9,import os,30,kmp,8,6330085,6330093,true
+handpicked,full,888,6129493,handpicked,7,return ,3732,naive,0,6417374,6417374,true
+handpicked,full,888,6129493,handpicked,7,return ,3732,kmp,7,6350718,6350725,true
+handpicked,full,888,6129493,handpicked,4,def ,2501,naive,0,6273592,6273592,true
+handpicked,full,888,6129493,handpicked,4,def ,2501,kmp,3,6240748,6240751,true
+handpicked,full,888,6129493,handpicked,4,TODO,33,naive,0,6160597,6160597,true
+handpicked,full,888,6129493,handpicked,4,TODO,33,kmp,3,6162859,6162862,true
+handpicked,full,888,6129493,handpicked,9,function ,2221,naive,0,6224124,6224124,true
+handpicked,full,888,6129493,handpicked,9,function ,2221,kmp,8,6198138,6198146,true
+handpicked,full,888,6129493,handpicked,23,public static void main,6,naive,0,6252736,6252736,true
+handpicked,full,888,6129493,handpicked,23,public static void main,6,kmp,22,6247073,6247095,true
+handpicked,full,888,6129493,handpicked,4,a\u{e7}\u{e3}o,0,naive,0,6374607,6374607,true
+handpicked,full,888,6129493,handpicked,4,a\u{e7}\u{e3}o,0,kmp,3,6377251,6377254,true
+handpicked,full,888,6129493,handpicked,20,xyzzy-nao-existe-123,0,naive,0,6137947,6137947,true
+handpicked,full,888,6129493,handpicked,20,xyzzy-nao-existe-123,0,kmp,20,6153752,6153772,true
